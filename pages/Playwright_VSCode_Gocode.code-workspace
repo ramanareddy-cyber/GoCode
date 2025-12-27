@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../../Playwright_VSCodeExt"
+		},
+		{
+			"path": "../../Playwright"
+		},
+		{
+			"path": "../../JavaScriptLearning"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "JavaScriptLearning"
+	}
+}
